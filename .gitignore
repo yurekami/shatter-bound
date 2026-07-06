@@ -1,0 +1,11 @@
+# Lean / Lake build artifacts and the (multi-GB) Mathlib cache
+/.lake/
+/lake-packages/
+/build/
+*.olean
+*.ilean
+*.trace
+
+# Python
+__pycache__/
+*.pyc
